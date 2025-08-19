@@ -1,0 +1,101 @@
+body {
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(#78CBF5, white);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  text-align: center;
+
+  font-size: 18px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  line-height: 1.6;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+}
+
+#navbar {
+  list-style-type: none;
+  margin: 0 0 20px 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #028373;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#navbar li {
+  float: left;
+}
+
+#navbar a {
+  display: block;
+  color: #F0F0F0;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+h1 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #036;
+}
+
+h2 {
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #048;
+}
+
+h3 {
+  font-weight: 200;
+  margin-top: 0;
+  margin-bottom: 100px;
+  color: #aaa;
+}
+
+#secret {
+  font-size: 10px;
+  margin-bottom: 70px;
+  text-align: right;
+
+}
+
+#mycard {
+  margin: 80px auto;
+  float: none;
+}
+
+
+#about {
+  background-color: rgba(255, 255, 255, 0.85); 
+  border-radius: 15px;
+  padding: 30px;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 50px auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+#about h2 {
+  color: #004488;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.section {
+    padding: 0.5rem 2rem 1rem 2rem;
+}
+
+h4 {
+  font-weight: 200;
+  margin-top: 30px;
+  margin-bottom: 50px;
+
+}
